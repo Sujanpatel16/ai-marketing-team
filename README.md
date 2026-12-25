@@ -16,7 +16,7 @@ This repo is the GitHub home of the free AI skills and agents library at **[suja
 | [`agents/`](agents/) | 25 AI agent profiles (`AGENT.md`): role, setup steps, system prompt, guardrails and recommended skills |
 | [`skills/`](skills/) | 78 agent skills (`SKILL.md`), one folder per skill, following the open [Agent Skills](https://agentskills.io) format |
 
-Everything here was written by Sujan Patel and his team. Third-party skills that are shared with credit on the website are not included in this repo.
+Written by Sujan Patel, free to copy and adapt with a mention of sujanpatel.com. Third-party skills that are shared with credit on the website are not included in this repo.
 
 ## Install
 
@@ -55,6 +55,8 @@ cp -r ai-marketing-team/skills/* .cursor/skills/
 
 Paste a skill's `SKILL.md` or an agent's `AGENT.md` into your bot and ask it to save it as a skill, or start from the agent pages at [sujanpatel.com/ai-resources/agents/](https://sujanpatel.com/ai-resources/agents/).
 
+Or use the one-click **Install** links in the [AI agents table](#ai-agents-25) below to add a published agent template straight to Grok Bot.
+
 ### ChatGPT and other chat tools
 
 Open any `SKILL.md`, copy the text, and paste it into the chat with your task. Step-by-step setup for each app: [sujanpatel.com/ai-resources/how-to-use/](https://sujanpatel.com/ai-resources/how-to-use/).
@@ -69,33 +71,35 @@ git clone https://github.com/Sujanpatel16/ai-marketing-team.git
 
 Each agent is one role with a system prompt, recommended skills and approval guardrails: nothing is sent, published, bought or changed live without the owner's approval.
 
-| Agent | Role | File | Page |
-|---|---|---|---|
-| [Annie](https://sujanpatel.com/ai-resources/agents/annie/) | Acquisition Outreach | [`agents/annie/AGENT.md`](agents/annie/AGENT.md) | [sujanpatel.com/ai-resources/agents/annie/](https://sujanpatel.com/ai-resources/agents/annie/) |
-| [Ava](https://sujanpatel.com/ai-resources/agents/ava/) | Web App QA | [`agents/ava/AGENT.md`](agents/ava/AGENT.md) | [sujanpatel.com/ai-resources/agents/ava/](https://sujanpatel.com/ai-resources/agents/ava/) |
-| [Blake](https://sujanpatel.com/ai-resources/agents/blake/) | Blog Writer | [`agents/blake/AGENT.md`](agents/blake/AGENT.md) | [sujanpatel.com/ai-resources/agents/blake/](https://sujanpatel.com/ai-resources/agents/blake/) |
-| [Booky](https://sujanpatel.com/ai-resources/agents/booky/) | Kids' Book Maker | [`agents/booky/AGENT.md`](agents/booky/AGENT.md) | [sujanpatel.com/ai-resources/agents/booky/](https://sujanpatel.com/ai-resources/agents/booky/) |
-| [Brie](https://sujanpatel.com/ai-resources/agents/brie/) | Daily Brief | [`agents/brie/AGENT.md`](agents/brie/AGENT.md) | [sujanpatel.com/ai-resources/agents/brie/](https://sujanpatel.com/ai-resources/agents/brie/) |
-| [Fiona](https://sujanpatel.com/ai-resources/agents/fiona/) | Focus Group | [`agents/fiona/AGENT.md`](agents/fiona/AGENT.md) | [sujanpatel.com/ai-resources/agents/fiona/](https://sujanpatel.com/ai-resources/agents/fiona/) |
-| [Koen](https://sujanpatel.com/ai-resources/agents/koen/) | Full Stack Engineer | [`agents/koen/AGENT.md`](agents/koen/AGENT.md) | [sujanpatel.com/ai-resources/agents/koen/](https://sujanpatel.com/ai-resources/agents/koen/) |
-| [Landy](https://sujanpatel.com/ai-resources/agents/landy/) | Landing Page Expert | [`agents/landy/AGENT.md`](agents/landy/AGENT.md) | [sujanpatel.com/ai-resources/agents/landy/](https://sujanpatel.com/ai-resources/agents/landy/) |
-| [Leo](https://sujanpatel.com/ai-resources/agents/leo/) | Learning & Skills | [`agents/leo/AGENT.md`](agents/leo/AGENT.md) | [sujanpatel.com/ai-resources/agents/leo/](https://sujanpatel.com/ai-resources/agents/leo/) |
-| [Mark](https://sujanpatel.com/ai-resources/agents/mark/) | Product Marketer | [`agents/mark/AGENT.md`](agents/mark/AGENT.md) | [sujanpatel.com/ai-resources/agents/mark/](https://sujanpatel.com/ai-resources/agents/mark/) |
-| [Marty](https://sujanpatel.com/ai-resources/agents/marty/) | Market Researcher | [`agents/marty/AGENT.md`](agents/marty/AGENT.md) | [sujanpatel.com/ai-resources/agents/marty/](https://sujanpatel.com/ai-resources/agents/marty/) |
-| [Michael Scott](https://sujanpatel.com/ai-resources/agents/michael-scott/) | Chief of Staff | [`agents/michael-scott/AGENT.md`](agents/michael-scott/AGENT.md) | [sujanpatel.com/ai-resources/agents/michael-scott/](https://sujanpatel.com/ai-resources/agents/michael-scott/) |
-| [Nina](https://sujanpatel.com/ai-resources/agents/nina/) | News & Opportunity Radar | [`agents/nina/AGENT.md`](agents/nina/AGENT.md) | [sujanpatel.com/ai-resources/agents/nina/](https://sujanpatel.com/ai-resources/agents/nina/) |
-| [Penny](https://sujanpatel.com/ai-resources/agents/penny/) | Marketing & Product PM | [`agents/penny/AGENT.md`](agents/penny/AGENT.md) | [sujanpatel.com/ai-resources/agents/penny/](https://sujanpatel.com/ai-resources/agents/penny/) |
-| [Priya](https://sujanpatel.com/ai-resources/agents/priya/) | Product Manager | [`agents/priya/AGENT.md`](agents/priya/AGENT.md) | [sujanpatel.com/ai-resources/agents/priya/](https://sujanpatel.com/ai-resources/agents/priya/) |
-| [Quinn](https://sujanpatel.com/ai-resources/agents/quinn/) | Book QA | [`agents/quinn/AGENT.md`](agents/quinn/AGENT.md) | [sujanpatel.com/ai-resources/agents/quinn/](https://sujanpatel.com/ai-resources/agents/quinn/) |
-| [Samy](https://sujanpatel.com/ai-resources/agents/samy/) | House Stuff | [`agents/samy/AGENT.md`](agents/samy/AGENT.md) | [sujanpatel.com/ai-resources/agents/samy/](https://sujanpatel.com/ai-resources/agents/samy/) |
-| [Sasha](https://sujanpatel.com/ai-resources/agents/sasha/) | Social Strategist | [`agents/sasha/AGENT.md`](agents/sasha/AGENT.md) | [sujanpatel.com/ai-resources/agents/sasha/](https://sujanpatel.com/ai-resources/agents/sasha/) |
-| [Scrapy](https://sujanpatel.com/ai-resources/agents/scrapy/) | Data Gatherer | [`agents/scrapy/AGENT.md`](agents/scrapy/AGENT.md) | [sujanpatel.com/ai-resources/agents/scrapy/](https://sujanpatel.com/ai-resources/agents/scrapy/) |
-| [Steve](https://sujanpatel.com/ai-resources/agents/steve/) | Outreach | [`agents/steve/AGENT.md`](agents/steve/AGENT.md) | [sujanpatel.com/ai-resources/agents/steve/](https://sujanpatel.com/ai-resources/agents/steve/) |
-| [The Professor](https://sujanpatel.com/ai-resources/agents/the-professor/) | Agent Designer & Optimizer | [`agents/the-professor/AGENT.md`](agents/the-professor/AGENT.md) | [sujanpatel.com/ai-resources/agents/the-professor/](https://sujanpatel.com/ai-resources/agents/the-professor/) |
-| [Trey](https://sujanpatel.com/ai-resources/agents/trey/) | Traction & Analytics Coach | [`agents/trey/AGENT.md`](agents/trey/AGENT.md) | [sujanpatel.com/ai-resources/agents/trey/](https://sujanpatel.com/ai-resources/agents/trey/) |
-| [Uma](https://sujanpatel.com/ai-resources/agents/uma/) | UI Designer | [`agents/uma/AGENT.md`](agents/uma/AGENT.md) | [sujanpatel.com/ai-resources/agents/uma/](https://sujanpatel.com/ai-resources/agents/uma/) |
-| [Vic](https://sujanpatel.com/ai-resources/agents/vic/) | Short Video | [`agents/vic/AGENT.md`](agents/vic/AGENT.md) | [sujanpatel.com/ai-resources/agents/vic/](https://sujanpatel.com/ai-resources/agents/vic/) |
-| [Web QA Team](https://sujanpatel.com/ai-resources/agents/web-qa-team/) | Pre-publish QA | [`agents/web-qa-team/AGENT.md`](agents/web-qa-team/AGENT.md) | [sujanpatel.com/ai-resources/agents/web-qa-team/](https://sujanpatel.com/ai-resources/agents/web-qa-team/) |
+22 published Grok Bot templates are linked in the table: click **Install** to add one to Grok Bot in one click. Wes and Moe are the website and mobile testers on the Web QA Team.
+
+| Agent | Role | File | Page | Grok Bot |
+|---|---|---|---|---|
+| [Annie](https://sujanpatel.com/ai-resources/agents/annie/) | Acquisition Outreach | [`agents/annie/AGENT.md`](agents/annie/AGENT.md) | [sujanpatel.com/ai-resources/agents/annie/](https://sujanpatel.com/ai-resources/agents/annie/) | [Install](https://x.ai/bot/D_JIhg5_eN1DIahqVT98f) |
+| [Ava](https://sujanpatel.com/ai-resources/agents/ava/) | Web App QA | [`agents/ava/AGENT.md`](agents/ava/AGENT.md) | [sujanpatel.com/ai-resources/agents/ava/](https://sujanpatel.com/ai-resources/agents/ava/) | [Install](https://x.ai/bot/5qN6VyjRkK7UynVPuKvA_) |
+| [Blake](https://sujanpatel.com/ai-resources/agents/blake/) | Blog Writer | [`agents/blake/AGENT.md`](agents/blake/AGENT.md) | [sujanpatel.com/ai-resources/agents/blake/](https://sujanpatel.com/ai-resources/agents/blake/) | [Install](https://x.ai/bot/aEVHlyiZqiruB6x438b20) |
+| [Booky](https://sujanpatel.com/ai-resources/agents/booky/) | Kids' Book Maker | [`agents/booky/AGENT.md`](agents/booky/AGENT.md) | [sujanpatel.com/ai-resources/agents/booky/](https://sujanpatel.com/ai-resources/agents/booky/) | [Install](https://x.ai/bot/6HGWdcFcYZskJhciNsew9) |
+| [Brie](https://sujanpatel.com/ai-resources/agents/brie/) | Daily Brief | [`agents/brie/AGENT.md`](agents/brie/AGENT.md) | [sujanpatel.com/ai-resources/agents/brie/](https://sujanpatel.com/ai-resources/agents/brie/) | [Install](https://x.ai/bot/kJOeOrYRZigHj-37V7sul) |
+| [Fiona](https://sujanpatel.com/ai-resources/agents/fiona/) | Focus Group | [`agents/fiona/AGENT.md`](agents/fiona/AGENT.md) | [sujanpatel.com/ai-resources/agents/fiona/](https://sujanpatel.com/ai-resources/agents/fiona/) | [Install](https://x.ai/bot/8m0CHL9rr7Bs8sOeti3nM) |
+| [Koen](https://sujanpatel.com/ai-resources/agents/koen/) | Full Stack Engineer | [`agents/koen/AGENT.md`](agents/koen/AGENT.md) | [sujanpatel.com/ai-resources/agents/koen/](https://sujanpatel.com/ai-resources/agents/koen/) | [Install](https://x.ai/bot/qCwejGLOu0fNHKBfpt-lq) |
+| [Landy](https://sujanpatel.com/ai-resources/agents/landy/) | Landing Page Expert | [`agents/landy/AGENT.md`](agents/landy/AGENT.md) | [sujanpatel.com/ai-resources/agents/landy/](https://sujanpatel.com/ai-resources/agents/landy/) | [Install](https://x.ai/bot/lrFXsZTAK9AKEwQ6cDdAC) |
+| [Leo](https://sujanpatel.com/ai-resources/agents/leo/) | Learning & Skills | [`agents/leo/AGENT.md`](agents/leo/AGENT.md) | [sujanpatel.com/ai-resources/agents/leo/](https://sujanpatel.com/ai-resources/agents/leo/) | [Install](https://x.ai/bot/Dihh68c6lwSmgl8UywQva) |
+| [Mark](https://sujanpatel.com/ai-resources/agents/mark/) | Product Marketer | [`agents/mark/AGENT.md`](agents/mark/AGENT.md) | [sujanpatel.com/ai-resources/agents/mark/](https://sujanpatel.com/ai-resources/agents/mark/) | [Install](https://x.ai/bot/KMfOmPVfRNBqwkOTzcZKF) |
+| [Marty](https://sujanpatel.com/ai-resources/agents/marty/) | Market Researcher | [`agents/marty/AGENT.md`](agents/marty/AGENT.md) | [sujanpatel.com/ai-resources/agents/marty/](https://sujanpatel.com/ai-resources/agents/marty/) | — |
+| [Michael Scott](https://sujanpatel.com/ai-resources/agents/michael-scott/) | Chief of Staff | [`agents/michael-scott/AGENT.md`](agents/michael-scott/AGENT.md) | [sujanpatel.com/ai-resources/agents/michael-scott/](https://sujanpatel.com/ai-resources/agents/michael-scott/) | [Install](https://x.ai/bot/gnF7ngob8dJ5Tz15YNRYU) |
+| [Nina](https://sujanpatel.com/ai-resources/agents/nina/) | News & Opportunity Radar | [`agents/nina/AGENT.md`](agents/nina/AGENT.md) | [sujanpatel.com/ai-resources/agents/nina/](https://sujanpatel.com/ai-resources/agents/nina/) | — |
+| [Penny](https://sujanpatel.com/ai-resources/agents/penny/) | Marketing & Product PM | [`agents/penny/AGENT.md`](agents/penny/AGENT.md) | [sujanpatel.com/ai-resources/agents/penny/](https://sujanpatel.com/ai-resources/agents/penny/) | [Install](https://x.ai/bot/GbiTBPWjzHtukdYdfVbGE) |
+| [Priya](https://sujanpatel.com/ai-resources/agents/priya/) | Product Manager | [`agents/priya/AGENT.md`](agents/priya/AGENT.md) | [sujanpatel.com/ai-resources/agents/priya/](https://sujanpatel.com/ai-resources/agents/priya/) | [Install](https://x.ai/bot/8udLXAyCJzdVPY_n3pWG4) |
+| [Quinn](https://sujanpatel.com/ai-resources/agents/quinn/) | Book QA | [`agents/quinn/AGENT.md`](agents/quinn/AGENT.md) | [sujanpatel.com/ai-resources/agents/quinn/](https://sujanpatel.com/ai-resources/agents/quinn/) | — |
+| [Samy](https://sujanpatel.com/ai-resources/agents/samy/) | House Stuff | [`agents/samy/AGENT.md`](agents/samy/AGENT.md) | [sujanpatel.com/ai-resources/agents/samy/](https://sujanpatel.com/ai-resources/agents/samy/) | [Install](https://x.ai/bot/3YSAKMd_rlAhhYY9ztymO) |
+| [Sasha](https://sujanpatel.com/ai-resources/agents/sasha/) | Social Strategist | [`agents/sasha/AGENT.md`](agents/sasha/AGENT.md) | [sujanpatel.com/ai-resources/agents/sasha/](https://sujanpatel.com/ai-resources/agents/sasha/) | [Install](https://x.ai/bot/36DuLmA3o6s1OujssyQ26) |
+| [Scrapy](https://sujanpatel.com/ai-resources/agents/scrapy/) | Data Gatherer | [`agents/scrapy/AGENT.md`](agents/scrapy/AGENT.md) | [sujanpatel.com/ai-resources/agents/scrapy/](https://sujanpatel.com/ai-resources/agents/scrapy/) | [Install](https://x.ai/bot/OmkCorWJiakk753Xqhfoi) |
+| [Steve](https://sujanpatel.com/ai-resources/agents/steve/) | Outreach | [`agents/steve/AGENT.md`](agents/steve/AGENT.md) | [sujanpatel.com/ai-resources/agents/steve/](https://sujanpatel.com/ai-resources/agents/steve/) | [Install](https://x.ai/bot/CDAYEV5EZp0Z9CHYcuQoH) |
+| [The Professor](https://sujanpatel.com/ai-resources/agents/the-professor/) | Agent Designer & Optimizer | [`agents/the-professor/AGENT.md`](agents/the-professor/AGENT.md) | [sujanpatel.com/ai-resources/agents/the-professor/](https://sujanpatel.com/ai-resources/agents/the-professor/) | — |
+| [Trey](https://sujanpatel.com/ai-resources/agents/trey/) | Traction & Analytics Coach | [`agents/trey/AGENT.md`](agents/trey/AGENT.md) | [sujanpatel.com/ai-resources/agents/trey/](https://sujanpatel.com/ai-resources/agents/trey/) | [Install](https://x.ai/bot/FJ7WzDaPTpmQ9SiJ6ajKq) |
+| [Uma](https://sujanpatel.com/ai-resources/agents/uma/) | UI Designer | [`agents/uma/AGENT.md`](agents/uma/AGENT.md) | [sujanpatel.com/ai-resources/agents/uma/](https://sujanpatel.com/ai-resources/agents/uma/) | [Install](https://x.ai/bot/wZ2DE-jY2l6POtFNuM9MW) |
+| [Vic](https://sujanpatel.com/ai-resources/agents/vic/) | Short Video | [`agents/vic/AGENT.md`](agents/vic/AGENT.md) | [sujanpatel.com/ai-resources/agents/vic/](https://sujanpatel.com/ai-resources/agents/vic/) | [Install](https://x.ai/bot/5UORZS4QC1H90CxFOq13f) |
+| [Web QA Team](https://sujanpatel.com/ai-resources/agents/web-qa-team/) | Pre-publish QA | [`agents/web-qa-team/AGENT.md`](agents/web-qa-team/AGENT.md) | [sujanpatel.com/ai-resources/agents/web-qa-team/](https://sujanpatel.com/ai-resources/agents/web-qa-team/) | [Install Wes](https://x.ai/bot/Aka2T1_yDOw5AXmifcqJ5) · [Install Moe](https://x.ai/bot/8g_72Gn5biLnywcno3bn7) |
 
 ## Agent skills (78)
 

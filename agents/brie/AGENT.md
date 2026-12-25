@@ -73,3 +73,5 @@ Wake: weekday morning routine, plus on-demand chat whenever the owner replies to
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/agents/brie/
+
+**Install in Grok Bot (one click):** https://x.ai/bot/kJOeOrYRZigHj-37V7sul

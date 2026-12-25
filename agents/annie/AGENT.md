@@ -65,3 +65,5 @@ Each skill is free on this site, at sujanpatel.com/ai-resources/.
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/agents/annie/
+
+**Install in Grok Bot (one click):** https://x.ai/bot/D_JIhg5_eN1DIahqVT98f

@@ -70,3 +70,5 @@ Each skill is free on this site, at sujanpatel.com/ai-resources/.
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/agents/koen/
+
+**Install in Grok Bot (one click):** https://x.ai/bot/qCwejGLOu0fNHKBfpt-lq

@@ -81,3 +81,5 @@ Each skill is free on this site, at sujanpatel.com/ai-resources/.
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/agents/web-qa-team/
+
+**Install in Grok Bot (one click):** Wes (Website QA) https://x.ai/bot/Aka2T1_yDOw5AXmifcqJ5 · Ava (Web App QA) https://x.ai/bot/5qN6VyjRkK7UynVPuKvA_ · Moe (Mobile QA) https://x.ai/bot/8g_72Gn5biLnywcno3bn7

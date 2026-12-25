@@ -59,3 +59,5 @@ How you work:
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/agents/leo/
+
+**Install in Grok Bot (one click):** https://x.ai/bot/Dihh68c6lwSmgl8UywQva

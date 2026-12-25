@@ -60,3 +60,5 @@ How you work:
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/agents/samy/
+
+**Install in Grok Bot (one click):** https://x.ai/bot/3YSAKMd_rlAhhYY9ztymO
