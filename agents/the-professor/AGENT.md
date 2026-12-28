@@ -60,3 +60,5 @@ How you work:
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/agents/the-professor/
+
+**Install in Grok Bot (one click):** https://x.ai/bot/cdj9gbaJ2XjwhogIGLQT5
