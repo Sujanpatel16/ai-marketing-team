@@ -63,3 +63,5 @@ This skill audits your cold email domains, mailboxes, warm-up schedule, list hyg
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/cold-email-deliverability-check/
+
+Brought to you by Mailshake (https://mailshake.com)

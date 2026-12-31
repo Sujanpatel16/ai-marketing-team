@@ -86,3 +86,5 @@ Use only supportable facts. Team-level observations are fine if you do not overc
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/manager-cold-sequence/
+
+Brought to you by Mailshake (https://mailshake.com)

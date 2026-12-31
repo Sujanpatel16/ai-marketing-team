@@ -86,3 +86,5 @@ Use only facts you can support. Role-level observations are fine if you do not p
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/vp-cold-sequence/
+
+Brought to you by Mailshake (https://mailshake.com)

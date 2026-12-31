@@ -107,3 +107,5 @@ Every draft waits for human approval before it is sent.
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/first-cold-email/
+
+Brought to you by Mailshake (https://mailshake.com)

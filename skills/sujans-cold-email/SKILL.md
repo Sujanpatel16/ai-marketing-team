@@ -60,3 +60,5 @@ Subject lines are lowercase, 5 words or fewer, specific and honest. Send follow-
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/sujans-cold-email/
+
+Brought to you by Mailshake (https://mailshake.com)

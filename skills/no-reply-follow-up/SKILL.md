@@ -93,3 +93,5 @@ Use verified facts. Careful role-level observations are fine if you do not overc
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/no-reply-follow-up/
+
+Brought to you by Mailshake (https://mailshake.com)

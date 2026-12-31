@@ -84,3 +84,5 @@ Every tool below has an API, an MCP server or an agent skill, checked on the too
 ---
 
 From Sujan Patel's free AI skills library, updated when our agents hit new mistakes: https://sujanpatel.com/ai-resources/cold-email-agent-tools/
+
+Brought to you by Mailshake (https://mailshake.com)

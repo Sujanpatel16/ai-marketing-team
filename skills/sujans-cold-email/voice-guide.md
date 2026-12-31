@@ -210,3 +210,5 @@ Thanks,
 - https://www.forbes.com/sites/sujanpatel/2015/09/09/how-to-email-cold-prospects-and-get-people-to-respond/
 - https://learn.g2.com/cold-email-outreach
 - https://www.callpage.io/blog/posts/sujan-patel-13-tips-to-deliver-smart-cold-emails
+
+Brought to you by Mailshake (https://mailshake.com)
