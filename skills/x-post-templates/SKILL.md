@@ -1,0 +1,320 @@
+---
+name: x-post-templates
+description: Draft X posts with 15 proven X post templates and 15 hooks from RadarPost's research. Use when writing, rewriting or reviewing an X post, or when asked for an X template, hook or opening line.
+metadata:
+  library_version: "2026.12.31-2"
+  last_updated: "2026-12-31"
+  source: "RadarPost.ai"
+---
+
+# X Post Templates & Hooks
+
+From RadarPost.ai: https://radarpost.ai
+
+Library version 2026.12.31-2. Last updated Dec 31, 2026. 30 X items.
+
+Use the structure, not another creator's wording, story or numbers. Pick a template for the structure and, optionally, a hook for the opening line.
+
+## How to draft
+
+1. Get the idea. If the user gave no idea, ask for it in one line. Ask for the audience and goal only if they change the draft.
+2. Pick the template that fits the idea and goal. If the user named one, use it.
+3. Pick a hook for the opening line, or write an opening that fits the template.
+4. Write 3 distinct drafts. Draft 1 follows the template and hook most closely. Drafts 2 and 3 take a different angle.
+5. Use only the user's facts. Put [brackets] around any detail you don't have. Never invent numbers, names or results.
+6. Limit: 280 characters for a standard post.
+7. For a thread, number the posts and keep each one within the limit.
+8. Label each draft with the template and hook used. Return drafts as plain text the user can copy.
+
+Prefer drafting in the browser? Use the [Free AI Tweet Generator](https://radarpost.ai/tools/tweet-generator/).
+
+## Templates
+
+### Short standalone text post
+
+- Angle: One original thought, standing alone
+- Structure: One to three short lines. No link, no quote.
+- Example: Most onboarding flows fail because they explain the product before showing it.
+- Why it works: Lets the idea stand on its own; link posts and quote posts did worse.
+- When to use: Opinions, lessons and observations without a link.
+- Source: [RadarPost Social Media Engagement Study (23,565 posts, December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
+
+### Original video
+
+- Angle: Show the product or process in native video
+- Structure: Short caption, native video.
+- Example: A 30-second screen recording of a post going from idea to scheduled.
+- Why it works: Videos made up a larger share of breakout posts than of all X posts during the holidays.
+- When to use: Demos, builds, before-and-after clips.
+- Source: [RadarPost holiday social media report (December 2026)](https://radarpost.ai/blog/holiday-social-media-2026/)
+
+### Screenshot proof
+
+- Angle: Back the claim with visible proof
+- Structure: Claim line, concrete detail, screenshot.
+- Example: Activation doubled after we cut four steps. Screenshot of the chart attached.
+- Why it works: Provides visible evidence and a reference readers can save.
+- When to use: Results, dashboards, specs.
+- Source: [RadarPost creator teardown, December 2026](https://radarpost.ai/blog/eric-siu-teardown/)
+
+### Very short post
+
+- Angle: One point in 140 characters or fewer
+- Structure: One line, 140 characters max.
+- Example: Shorter onboarding, more activated users.
+- Why it works: Keeps a single idea quick to read.
+- When to use: Sharp observations and one-liners.
+- Source: [Study of 323 viral B2B X posts (sujanpatel.com)](https://sujanpatel.com/ai-resources/b2b-x-viral-study/)
+
+### Quote a post and add your own opinion
+
+- Angle: Join a conversation that's already happening with your own view
+- Structure: Quote a post people are discussing, add a clear view in 1–5 lines, and stop. Have a real opinion; don't just agree.
+- Example: Quote post: a thread on solo founders. Your take: teams of one will outbuild teams of ten, and here's why.
+- Why it works: Joins a conversation already happening. The guide's rule is to have a real opinion, not just agree.
+- When to use: Reacting to posts people are discussing.
+- Source: [x.com](https://x.com/levelsio/status/2137130869139931146); [x.com](https://x.com/dannypostma/status/2133395685848539179)
+
+### Place or travel note with photos
+
+- Angle: Share a personal observation from a place you visited
+- Structure: A personal note about a real place, with photos.
+- Example: Back in Lisbon after four years. The coffee is still the best part. Three photos from the trip.
+- Why it works: A personal observation about a real place, with photos, reads as everyday life rather than promotion.
+- When to use: Travel, events, conferences and everyday moments.
+- Source: [x.com](https://x.com/levelsio/status/2136832586206814611); [x.com](https://x.com/levelsio/status/2137765288414241133); [www.linkedin.com](https://www.linkedin.com/posts/gisenberg_i-spent-48-hours-in-sf-with-billionaires-activity-7516183496734793728-waLL)
+
+### Multi-image how-to carousel
+
+- Angle: Promise an outcome, then walk through the steps across several images
+- Structure: Outcome in the first line, one step per image, closing slide.
+- Example: how to plan a month of posts in one afternoon. 8 slides, one step each.
+- Why it works: Slides walk through the steps of a promised outcome, so readers save the post to use later.
+- When to use: How-to guides readers will want to save.
+- Source: [x.com](https://x.com/gregisenberg/status/2135741839420596348); [x.com](https://x.com/gregisenberg/status/2136465370194031005); [www.threads.com](https://www.threads.com/@gregisenberg/post/DhS5PSzm6Ab)
+
+### Free crash course video
+
+- Angle: Offer a long video as a complete free course
+- Structure: What the course teaches, how long it is, “here it is for free”, the video.
+- Example: A 2-hour crash course on planning content with AI. Here it is, free.
+- Why it works: Presents a long video as a complete course and says it is free, which gives readers a reason to bookmark it.
+- When to use: Long tutorials and crash courses.
+- Source: [x.com](https://x.com/gregisenberg/status/2137705438259085554); [x.com](https://x.com/gregisenberg/status/2135132724583112868); [www.youtube.com](https://www.youtube.com/watch?v=67BmkptgTms)
+
+### Step-by-step plan in short lines
+
+- Angle: Lay out a practical plan as short lines in order
+- Structure: A title line, then one short step per line, in order.
+- Example: The weekend launch plan:
+> pick one product
+> price it at $49
+> post it everywhere
+> reply to every comment
+- Why it works: Short quoted lines lay out a play in order, and readers saved it: bookmarks beat likes.
+- When to use: Playbooks and tactics readers will save.
+- Source: [x.com](https://x.com/marclou/status/2135282365547348214); [x.com](https://x.com/gregisenberg/status/2134831458250326025)
+
+### Year-in-review list with results
+
+- Angle: List a year of results in one post
+- Structure: “[Year] as a [role]”, then a list of results, optionally compared with a year ago.
+- Example: 2026 as a solo founder:
+- Launched 4 products
+- Reached 10,000 users
+- Hired my first teammate
+- Why it works: A year-end list gives readers many checkable results in one post.
+- When to use: Year-end reviews.
+- Source: [x.com](https://x.com/marclou/status/2138239366292201547); [x.com](https://x.com/tryramp/status/2115837683368964551)
+
+### Doubt a viral claim, then test it live
+
+- Angle: Question a popular claim, then test it and report back
+- Structure: The claim, your doubt, “let me try this myself”, then results as replies to your own post.
+- Example: I'd call this BS. Let me try it myself. I'll report back in an hour.
+- Why it works: Starts from a claim people are already discussing, states doubt openly, and promises a result, which gives people a reason to come back.
+- When to use: Viral claims, demos and trends worth checking.
+- Source: [x.com](https://x.com/tdinh_me/status/2133394138439819530); [x.com](https://x.com/localghost/status/2133295916090261980); [x.com](https://x.com/tdinh_me/status/2133458888548925917)
+
+### Demo of a tool you built for yourself
+
+- Angle: Show a tool you built to solve your own problem
+- Structure: What you built and why, one or two lines on how it works, a video demo.
+- Example: I built a tiny app to control my home server from my phone. Fast, and it just works. Demo below.
+- Why it works: A small tool made for your own use, shown working on video, is concrete and easy to judge.
+- When to use: Side projects, internal tools and demos.
+- Source: [x.com](https://x.com/tdinh_me/status/2133439029626732722)
+
+### Ranked list of other companies in your market
+
+- Angle: Rank other companies in your market so they share the post
+- Structure: Announce the list, say what it ranks, share the list or link.
+- Example: Introducing the 100 fastest-growing small software companies of 2026.
+- Why it works: A list of other companies gives everyone on it a reason to share the post, so the brand gets reach without promoting itself.
+- When to use: Industry lists, rankings and reports.
+- Source: [x.com](https://x.com/tryramp/status/2128572028538306893); [www.linkedin.com](https://www.linkedin.com/posts/ramp_introducing-ramp-rate-100-the-100-fastest-growing-activity-7534337736707723265-ClHD)
+
+### Tease an event before it happens
+
+- Angle: Give people a date to look forward to
+- Structure: A teaser question, the event name, the date, a clip or image.
+- Example: Fancy an encore? Our customer stories night is back. March 14.
+- Why it works: The teaser gave people a date to look forward to; the recap after the show did much less.
+- When to use: Events, launches and live shows before they happen.
+- Source: [x.com](https://x.com/tryramp/status/2130320556457079019)
+
+### Before-and-after cost story from your own business
+
+- Angle: Tell how a cost in your own business changed, with your own numbers
+- Structure: The cost before, what changed, the cost after, a punchline.
+- Example: When I launched, our ad clicks cost $0.30. Then competitors arrived and they went to $4.
+- Why it works: Real before-and-after numbers from the founder's own business make a lesson concrete, and the punchline invites replies.
+- When to use: Lessons from pricing, ads or operations.
+- Source: [x.com](https://x.com/dannypostma/status/2135701068701217104)
+
+## Hooks
+
+### Direct launch announcement
+
+- Angle: Say what launched, immediately
+- Structure: “Introducing”, “NEW:” or “Meet” + what launched.
+- Example: Introducing instant scheduling: type a prompt, get a week of posts.
+- Why it works: Tells readers immediately what is new.
+- When to use: Launch day posts and feature releases.
+- Source: [RadarPost Social Media Engagement Study (23,565 posts, December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
+
+### Offer a reusable resource
+
+- Angle: Give readers something to save and use
+- Structure: “Steal this:” + the resource, then what's inside.
+- Example: Steal this: our hook checklist for product launches.
+- Why it works: Gives readers something they can save and use.
+- When to use: Templates, skills, checklists, open-source resources.
+- Source: [Study of 323 viral B2B X posts (sujanpatel.com)](https://sujanpatel.com/ai-resources/b2b-x-viral-study/); [RadarPost creator teardown, December 2026](https://radarpost.ai/blog/eric-siu-teardown/)
+
+### What I'd do if starting over
+
+- Angle: Advice framed by a concrete constraint
+- Structure: “If I had to [goal] in [time] with [constraint], here's what I'd do:”, then steps.
+- Example: If I had to book 20 meetings in 30 days with no budget, here's what I'd do:
+- Why it works: Frames advice as a concrete situation with constraints.
+- When to use: Playbooks and how-to advice.
+- Source: [Study of 323 viral B2B X posts (sujanpatel.com)](https://sujanpatel.com/ai-resources/b2b-x-viral-study/)
+
+### Lead with a research finding
+
+- Angle: Open with a finding from data
+- Structure: “We looked at [N] [things].” + what the best ones did.
+- Example: We looked at 500 onboarding flows. The ones that activated users did one thing.
+- Why it works: Offers a finding grounded in observed data.
+- When to use: Research, benchmarks, teardowns.
+- Source: [Study of 323 viral B2B X posts (sujanpatel.com)](https://sujanpatel.com/ai-resources/b2b-x-viral-study/)
+
+### Call out a specific audience
+
+- Angle: Name the group the post is for
+- Structure: “PSA to anyone [doing X]:” + the point.
+- Example: PSA to anyone rebuilding onboarding:
+- Why it works: Tells a defined group that the post is for them.
+- When to use: Tips aimed at one role or niche.
+- Source: [Study of 323 viral B2B X posts (sujanpatel.com)](https://sujanpatel.com/ai-resources/b2b-x-viral-study/)
+
+### Opening question
+
+- Angle: Start with a question
+- Structure: Question in the first line, optional context after.
+- Example: What's the one onboarding step your users always skip?
+- Why it works: Starts the post with something the reader may want answered; X studies disagree on this hook.
+- When to use: Conversation starters. Results are mixed across studies.
+- Source: [RadarPost Social Media Engagement Study (23,565 posts, December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [Study of 323 viral B2B X posts (sujanpatel.com)](https://sujanpatel.com/ai-resources/b2b-x-viral-study/)
+
+### Breaking-news response to press
+
+- Angle: Present your reply to a news story as news of its own
+- Structure: “BREAKING:” + who responds + to what, often with a video reply.
+- Example: BREAKING: our CEO responds to this week's review.
+- Why it works: Frames the founder's reply to a news story as news of its own.
+- When to use: Responding to press coverage, reviews or public criticism.
+- Source: [x.com](https://x.com/im_roy_lee/status/2031020809376932049)
+
+### Answer a critic with a measurable result
+
+- Angle: Name the criticism, then answer with a specific result
+- Structure: The criticism in their words, then a measurable result that answers it.
+- Example: People keep calling me a one-trick marketer. I designed, built and marketed a bootstrapped product to $1M profit in a few months.
+- Why it works: States the criticism, then answers it with a specific result rather than an argument.
+- When to use: Answering critics or people who pigeonhole you.
+- Source: [x.com](https://x.com/im_roy_lee/status/2052916895393673339)
+
+### Reframe the accusation with past examples
+
+- Angle: Show that people once said the same about tools they now accept
+- Structure: “They called [old tool] [accusation].” repeated, then “They'll say the same about [new thing].”
+- Example: They called calculators cheating. They called search engines cheating. People will say the same about AI.
+- Why it works: Turns the criticism launched at the product into an argument by comparing it to tools people now accept.
+- When to use: Defending a new product or category against a common complaint.
+- Source: [x.com](https://x.com/cluely/status/1914437287649140981); [x.com](https://x.com/cluely/status/1936138485494432205)
+
+### Mock announcement that brags
+
+- Angle: Open like bad news, then reveal good news as a joke
+- Structure: A mock-sad announcement line, then the good news.
+- Example: It's with a heavy heart that I announce we are still profitable.
+- Why it works: Opens like bad news and then reveals good news, so the brag reads as a joke.
+- When to use: Sharing good results without sounding like a plain brag.
+- Source: [x.com](https://x.com/cluely/status/1931190203378712992)
+
+### How to reach an outcome by a set time
+
+- Angle: Name a specific outcome and when the reader can reach it
+- Structure: “how to [outcome] [in 2027 / in about 30 minutes]”, then the steps.
+- Example: how to become a one-person marketing team in 2027:
+- Why it works: A lowercase line that names the outcome and a time or year.
+- When to use: How-to posts, carousels and guides.
+- Source: [x.com](https://x.com/gregisenberg/status/2135741839420596348); [x.com](https://x.com/gregisenberg/status/2136834481025925190); [www.threads.com](https://www.threads.com/@gregisenberg/post/DhS5PSzm6Ab); [x.com](https://x.com/clay/status/2133413544385217022)
+
+### Name a new job title
+
+- Angle: Give a changing kind of work a new job title
+- Structure: The new title, a short definition, why it matters now.
+- Example: The marketing engineer: a marketer who builds with AI agents. The most important hire of 2027.
+- Why it works: Giving a role a new name makes familiar work sound like a new opportunity.
+- When to use: New roles created by new tools or ways of working.
+- Source: [x.com](https://x.com/gregisenberg/status/2135741839420596348); [x.com](https://x.com/gregisenberg/status/2135176455193813427)
+
+### Send this to someone who would benefit
+
+- Angle: Describe who would benefit and ask readers to share it with them
+- Structure: “Send this to someone who [would benefit]”, then the resource.
+- Example: Send this to someone who wants to get great at AI agents in 2027.
+- Why it works: Describes the person who would benefit and asks the reader to share the resource with them.
+- When to use: Free resources, courses and guides.
+- Source: [x.com](https://x.com/gregisenberg/status/2135846771968655563)
+
+### Honest scorecard of wins and misses
+
+- Angle: Put the number of successes next to the number of failures
+- Structure: Total attempted, how many worked, how many didn't, then the lesson.
+- Example: Of my 50 projects: 6 worked, 44 didn't. Here's what the 6 had in common.
+- Why it works: Counting the failures next to the wins makes the claim believable, and the same post led on LinkedIn and Threads.
+- When to use: Reviews of your own projects, launches or experiments.
+- Source: [x.com](https://x.com/marclou/status/2133529396518789317); [www.linkedin.com](https://www.linkedin.com/posts/marclouvion_of-my-50-startups-6-made-100000-and-activity-7539295097214058496-vOCD); [www.threads.com](https://www.threads.com/@marclouvion/post/DhDGtQ6G1K0)
+
+### Very short mission statement
+
+- Angle: Declare a bold mission or challenge in a few words
+- Structure: “New mission.” + the bold goal in a few words.
+- Example: New personal mission. Build the best headshot tool on the internet.
+- Why it works: A very short, bold statement with no setup drew far more engagement than his usual posts.
+- When to use: Announcing a new direction or goal.
+- Source: [x.com](https://x.com/dannypostma/status/2136096352488894878)
+
+## Keep it current
+
+This file is library version 2026.12.31-2 (Dec 31, 2026). Downloaded copies don't update themselves. When you can, check https://sujanpatel.com/ai-resources/social-post-templates/manifest.json and tell the user if a newer library version exists. The latest version is always at https://sujanpatel.com/ai-resources/x-post-templates/
+
+---
+
+From RadarPost.ai: https://radarpost.ai · Page: https://sujanpatel.com/ai-resources/x-post-templates/
+
+Written by Sujan Patel, free to copy and adapt with a mention of sujanpatel.com

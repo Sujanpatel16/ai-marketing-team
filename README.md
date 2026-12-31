@@ -1,6 +1,6 @@
 # AI Marketing Team: Free AI Agents and Agent Skills for Marketing, Sales and Growth
 
-**25 original AI agents and 78 original agent skills by [Sujan Patel](https://sujanpatel.com/)**, free to copy into Claude, Claude Code, Cursor, ChatGPT, Grok Bot and other AI agent tools.
+**25 original AI agents and 86 original agent skills by [Sujan Patel](https://sujanpatel.com/)**, free to copy into Claude, Claude Code, Cursor, ChatGPT, Grok Bot and other AI agent tools.
 
 This repo is the GitHub home of the free AI skills and agents library at **[sujanpatel.com/ai-resources](https://sujanpatel.com/ai-resources/)**. Every agent and skill here links back to its own page on the site, where you can read it, copy it, and see how it is used.
 
@@ -14,7 +14,7 @@ This repo is the GitHub home of the free AI skills and agents library at **[suja
 | Folder | What it is |
 |---|---|
 | [`agents/`](agents/) | 25 AI agent profiles (`AGENT.md`): role, setup steps, system prompt, guardrails and recommended skills |
-| [`skills/`](skills/) | 78 agent skills (`SKILL.md`), one folder per skill, following the open [Agent Skills](https://agentskills.io) format |
+| [`skills/`](skills/) | 86 agent skills (`SKILL.md`), one folder per skill, following the open [Agent Skills](https://agentskills.io) format |
 
 Written by Sujan Patel, free to copy and adapt with a mention of sujanpatel.com. Third-party skills that are shared with credit on the website are not included in this repo.
 
@@ -101,7 +101,7 @@ Each agent is one role with a system prompt, recommended skills and approval gua
 | [Vic](https://sujanpatel.com/ai-resources/agents/vic/) | Short Video | [`agents/vic/AGENT.md`](agents/vic/AGENT.md) | [sujanpatel.com/ai-resources/agents/vic/](https://sujanpatel.com/ai-resources/agents/vic/) | [Install](https://x.ai/bot/5UORZS4QC1H90CxFOq13f) |
 | [Web QA Team](https://sujanpatel.com/ai-resources/agents/web-qa-team/) | Pre-publish QA | [`agents/web-qa-team/AGENT.md`](agents/web-qa-team/AGENT.md) | [sujanpatel.com/ai-resources/agents/web-qa-team/](https://sujanpatel.com/ai-resources/agents/web-qa-team/) | [Install Wes](https://x.ai/bot/Aka2T1_yDOw5AXmifcqJ5) · [Install Moe](https://x.ai/bot/8g_72Gn5biLnywcno3bn7) |
 
-## Agent skills (78)
+## Agent skills (86)
 
 ### Growth, strategy and research
 
@@ -183,6 +183,14 @@ Each agent is one role with a system prompt, recommended skills and approval gua
 | [Turn One Long Video Into Short Clips With Captions](https://sujanpatel.com/ai-resources/captions-and-clipping/) | Pull the sharpest 30-to-60-second standalone clips from a podcast, webinar, or YouTube video and prep clean, sound-off captions without watermark penalties. | [`skills/captions-and-clipping/SKILL.md`](skills/captions-and-clipping/SKILL.md) | [sujanpatel.com/ai-resources/captions-and-clipping/](https://sujanpatel.com/ai-resources/captions-and-clipping/) |
 | [Design a YouTube Thumbnail People Actually Click](https://sujanpatel.com/ai-resources/thumbnail-design/) | Plan high-click YouTube thumbnails paired with your video title—mobile-legible, one clear focal point, zero clickbait, and a simple A/B test plan. | [`skills/thumbnail-design/SKILL.md`](skills/thumbnail-design/SKILL.md) | [sujanpatel.com/ai-resources/thumbnail-design/](https://sujanpatel.com/ai-resources/thumbnail-design/) |
 | [Feature Launch Video AI Skill](https://sujanpatel.com/ai-resources/feature-launch-video/) | AI skill that makes a short demo video for each feature launch: breaks down a reference video shot by shot, rebuilds it and exports cuts for email and social. Use for every product feature launch, or when asked to make a launch, demo or teaser video: reverse-engineer a strong reference video shot by shot (rea-video), rebuild it in the brand's style for the new feature, and ship cuts for the announcement email (GIF embed), YouTube, social and the in-app pop-up. | [`skills/feature-launch-video/SKILL.md`](skills/feature-launch-video/SKILL.md) | [sujanpatel.com/ai-resources/feature-launch-video/](https://sujanpatel.com/ai-resources/feature-launch-video/) |
+| [X Post Templates & Hooks](https://sujanpatel.com/ai-resources/x-post-templates/) | Draft X posts with 15 proven X post templates and 15 hooks from RadarPost's research. | [`skills/x-post-templates/SKILL.md`](skills/x-post-templates/SKILL.md) | [sujanpatel.com/ai-resources/x-post-templates/](https://sujanpatel.com/ai-resources/x-post-templates/) |
+| [LinkedIn Post Templates & Hooks](https://sujanpatel.com/ai-resources/linkedin-post-templates/) | Draft LinkedIn posts with 12 proven LinkedIn post templates and 7 hooks from RadarPost's research. | [`skills/linkedin-post-templates/SKILL.md`](skills/linkedin-post-templates/SKILL.md) | [sujanpatel.com/ai-resources/linkedin-post-templates/](https://sujanpatel.com/ai-resources/linkedin-post-templates/) |
+| [Instagram Post Templates & Hooks](https://sujanpatel.com/ai-resources/instagram-post-templates/) | Draft Instagram captions with 11 proven Instagram post templates and 11 hooks from RadarPost's research. | [`skills/instagram-post-templates/SKILL.md`](skills/instagram-post-templates/SKILL.md) | [sujanpatel.com/ai-resources/instagram-post-templates/](https://sujanpatel.com/ai-resources/instagram-post-templates/) |
+| [Threads Post Templates & Hooks](https://sujanpatel.com/ai-resources/threads-post-templates/) | Draft Threads posts with 4 proven Threads post templates and 5 hooks from RadarPost's research. | [`skills/threads-post-templates/SKILL.md`](skills/threads-post-templates/SKILL.md) | [sujanpatel.com/ai-resources/threads-post-templates/](https://sujanpatel.com/ai-resources/threads-post-templates/) |
+| [Facebook Post Templates & Hooks](https://sujanpatel.com/ai-resources/facebook-post-templates/) | Draft Facebook posts with 4 proven Facebook post templates and 4 hooks from RadarPost's research. | [`skills/facebook-post-templates/SKILL.md`](skills/facebook-post-templates/SKILL.md) | [sujanpatel.com/ai-resources/facebook-post-templates/](https://sujanpatel.com/ai-resources/facebook-post-templates/) |
+| [TikTok Post Templates & Hooks](https://sujanpatel.com/ai-resources/tiktok-post-templates/) | Draft TikTok captions and scripts with 7 proven TikTok post templates and 5 hooks from RadarPost's research. | [`skills/tiktok-post-templates/SKILL.md`](skills/tiktok-post-templates/SKILL.md) | [sujanpatel.com/ai-resources/tiktok-post-templates/](https://sujanpatel.com/ai-resources/tiktok-post-templates/) |
+| [YouTube Post Templates & Hooks](https://sujanpatel.com/ai-resources/youtube-post-templates/) | Draft YouTube descriptions with 2 proven YouTube post templates and 6 hooks from RadarPost's research. | [`skills/youtube-post-templates/SKILL.md`](skills/youtube-post-templates/SKILL.md) | [sujanpatel.com/ai-resources/youtube-post-templates/](https://sujanpatel.com/ai-resources/youtube-post-templates/) |
+| [Bluesky Post Templates](https://sujanpatel.com/ai-resources/bluesky-post-templates/) | Draft Bluesky posts with 3 proven Bluesky post templates from RadarPost's research. | [`skills/bluesky-post-templates/SKILL.md`](skills/bluesky-post-templates/SKILL.md) | [sujanpatel.com/ai-resources/bluesky-post-templates/](https://sujanpatel.com/ai-resources/bluesky-post-templates/) |
 
 ### Product, design and engineering
 
